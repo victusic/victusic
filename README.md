@@ -74,7 +74,7 @@ Hi 👋 I'm Viktor Khoroshilov
   <tr>
     <td><a href="https://flip-chart.ru/">Flip</a></td>
     <td>2026</td>
-    <td width="30%">Description TBD</td>
+    <td width="30%">Commercial product: an online collaborative whiteboard with cloud and on-premise editions, SSO and a design system. Here I grew from the first front-end developer to middle.</td>
     <td width="30%">Коммерческий продукт: онлайн-доска для совместной работы с облачной и коробочной версиями, SSO и дизайн-системой. Здесь я вырос от первого фронтенд-разработчика до middle.</td>
     <td>React · TypeScript · Recoil · Chakra UI · Nx · Vite · WebSocket</td>
   </tr>
